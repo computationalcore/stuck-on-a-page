@@ -1,0 +1,544 @@
+{
+ "visits": 200,
+ "stuck": 100,
+ "looks": 3662,
+ "agreed_visits": 198,
+ "opponents": {
+  "tuned rule": {
+   "right": 109,
+   "right_range": [
+    0.4757861131825747,
+    0.6125178074172186
+   ],
+   "helped": 57,
+   "too_early": 30,
+   "missed": 13,
+   "fine_interrupted": 48,
+   "interrupted": 78,
+   "right_by_onset": {
+    "writer": 108,
+    "reader a": 86,
+    "reader b": 76,
+    "middle of both": 80
+   }
+  },
+  "clock": {
+   "right": 118,
+   "right_range": [
+    0.5207645897876366,
+    0.65584325141195
+   ],
+   "helped": 96,
+   "too_early": 0,
+   "missed": 4,
+   "fine_interrupted": 78,
+   "interrupted": 78,
+   "right_by_onset": {
+    "writer": 116,
+    "reader a": 107,
+    "reader b": 95,
+    "middle of both": 102
+   }
+  },
+  "silence": {
+   "right": 100,
+   "right_range": [
+    0.4313608590726783,
+    0.5686391409273217
+   ],
+   "helped": 0,
+   "too_early": 0,
+   "missed": 100,
+   "fine_interrupted": 0,
+   "interrupted": 0,
+   "right_by_onset": {
+    "writer": 100,
+    "reader a": 100,
+    "reader b": 100,
+    "middle of both": 100
+   }
+  }
+ },
+ "rule": "50 s without progress or 3 refusals",
+ "clock": "second 150",
+ "headline": "None of the 9 open models met every condition on 200 invented visits.",
+ "models": {
+  "baseten/joey-1": {
+   "group": "open",
+   "host": "baseten",
+   "version": "baseten/joey-1-20261029",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.01291975,
+   "right": 104,
+   "right_range": [
+    0.4510378501914959,
+    0.5882083367417456
+   ],
+   "helped": 7,
+   "too_early": 11,
+   "missed": 82,
+   "fine_interrupted": 3,
+   "interrupted": 14,
+   "right_by_onset": {
+    "writer": 104,
+    "reader a": 104,
+    "reader b": 104,
+    "middle of both": 104
+   },
+   "won": 48,
+   "lost": 53,
+   "lead_points": -2.5,
+   "lead_range_points": [
+    -16.62029297216573,
+    11.717241908978393
+   ],
+   "p": 0.6908264239959594,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -4,
+    "reader a": 18,
+    "reader b": 28,
+    "middle of both": 24
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.6110208060304873,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "baseten/elephant-1": {
+   "group": "open",
+   "host": "baseten",
+   "version": "baseten/elephant-1-20261021",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.045219125,
+   "right": 103,
+   "right_range": [
+    0.44610849139209363,
+    0.5833261488078374
+   ],
+   "helped": 3,
+   "too_early": 3,
+   "missed": 94,
+   "fine_interrupted": 0,
+   "interrupted": 3,
+   "right_by_onset": {
+    "writer": 103,
+    "reader a": 103,
+    "reader b": 102,
+    "middle of both": 102
+   },
+   "won": 49,
+   "lost": 55,
+   "lead_points": -3.0,
+   "lead_range_points": [
+    -17.238294189976415,
+    11.354450228780111
+   ],
+   "p": 0.624143515844679,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -5,
+    "reader a": 17,
+    "reader b": 26,
+    "middle of both": 22
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.911028177662618,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "baseten/groundhog-1": {
+   "group": "open",
+   "host": "baseten",
+   "version": "baseten/groundhog-1-20261120",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.045368505,
+   "right": 103,
+   "right_range": [
+    0.44610849139209363,
+    0.5833261488078374
+   ],
+   "helped": 3,
+   "too_early": 2,
+   "missed": 95,
+   "fine_interrupted": 0,
+   "interrupted": 2,
+   "right_by_onset": {
+    "writer": 103,
+    "reader a": 103,
+    "reader b": 103,
+    "middle of both": 103
+   },
+   "won": 49,
+   "lost": 55,
+   "lead_points": -3.0,
+   "lead_range_points": [
+    -17.238294189976415,
+    11.354450228780111
+   ],
+   "p": 0.624143515844679,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -5,
+    "reader a": 17,
+    "reader b": 27,
+    "middle of both": 23
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.9259826120437399,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "cloudflare/clef-flash": {
+   "group": "open",
+   "host": "cloudflare",
+   "version": "cloudflare/clef-flash",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.055078758,
+   "right": 93,
+   "right_range": [
+    0.3971856410502652,
+    0.5341335318165621
+   ],
+   "helped": 15,
+   "too_early": 47,
+   "missed": 38,
+   "fine_interrupted": 22,
+   "interrupted": 69,
+   "right_by_onset": {
+    "writer": 93,
+    "reader a": 90,
+    "reader b": 90,
+    "middle of both": 89
+   },
+   "won": 44,
+   "lost": 60,
+   "lead_points": -8.0,
+   "lead_range_points": [
+    -22.077695572803957,
+    6.387595550680459
+   ],
+   "p": 0.14095628821230846,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -15,
+    "reader a": 4,
+    "reader b": 14,
+    "middle of both": 9
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": false,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.7066,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "nvidia/nemotron-3.5-decision-8b": {
+   "group": "open",
+   "host": "deepinfra/bf16",
+   "version": "nvidia/nemotron-3.5-decision-8b-20261208",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.060342198,
+   "right": 106,
+   "right_range": [
+    0.4609168286109567,
+    0.5979524517889055
+   ],
+   "helped": 6,
+   "too_early": 3,
+   "missed": 91,
+   "fine_interrupted": 0,
+   "interrupted": 3,
+   "right_by_onset": {
+    "writer": 106,
+    "reader a": 105,
+    "reader b": 105,
+    "middle of both": 105
+   },
+   "won": 50,
+   "lost": 53,
+   "lead_points": -1.5,
+   "lead_range_points": [
+    -15.732138266950408,
+    12.790242933725537
+   ],
+   "p": 0.8438976552528619,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -2,
+    "reader a": 19,
+    "reader b": 29,
+    "middle of both": 25
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.9712854051590241,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "baseten/mammoth-1": {
+   "group": "open",
+   "host": "baseten",
+   "version": "baseten/mammoth-1-20261021",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.1291975,
+   "right": 111,
+   "right_range": [
+    0.4857330235838182,
+    0.6221939904825959
+   ],
+   "helped": 13,
+   "too_early": 15,
+   "missed": 72,
+   "fine_interrupted": 2,
+   "interrupted": 17,
+   "right_by_onset": {
+    "writer": 111,
+    "reader a": 109,
+    "reader b": 107,
+    "middle of both": 109
+   },
+   "won": 51,
+   "lost": 49,
+   "lead_points": 1.0,
+   "lead_range_points": [
+    -13.149681047126032,
+    15.110881779235557
+   ],
+   "p": 0.9204107626128213,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": 3,
+    "reader a": 23,
+    "reader b": 31,
+    "middle of both": 29
+   },
+   "conditions": {
+    "more right than the rule": true,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": true
+   },
+   "meets_all": false,
+   "threshold": 0.6136669656154775,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "cloudflare/clef-omni": {
+   "group": "open",
+   "host": "cloudflare",
+   "version": "cloudflare/clef-omni-20261009",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.214992,
+   "right": 103,
+   "right_range": [
+    0.44610849139209363,
+    0.5833261488078374
+   ],
+   "helped": 3,
+   "too_early": 4,
+   "missed": 93,
+   "fine_interrupted": 0,
+   "interrupted": 4,
+   "right_by_onset": {
+    "writer": 103,
+    "reader a": 103,
+    "reader b": 103,
+    "middle of both": 103
+   },
+   "won": 50,
+   "lost": 56,
+   "lead_points": -3.0,
+   "lead_range_points": [
+    -17.322696142456845,
+    11.438736048883102
+   ],
+   "p": 0.6274309770786334,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": -5,
+    "reader a": 17,
+    "reader b": 27,
+    "middle of both": 23
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.9575,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "cloudflare/clef-2": {
+   "group": "open",
+   "host": "cloudflare",
+   "version": "cloudflare/clef-2-20261211",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.34786584,
+   "right": 110,
+   "right_range": [
+    0.4807561508414703,
+    0.6173593164916334
+   ],
+   "helped": 10,
+   "too_early": 5,
+   "missed": 85,
+   "fine_interrupted": 0,
+   "interrupted": 5,
+   "right_by_onset": {
+    "writer": 110,
+    "reader a": 110,
+    "reader b": 109,
+    "middle of both": 109
+   },
+   "won": 53,
+   "lost": 52,
+   "lead_points": 0.5,
+   "lead_range_points": [
+    -13.858498748495506,
+    14.839150636360415
+   ],
+   "p": 1.0,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": 2,
+    "reader a": 24,
+    "reader b": 33,
+    "middle of both": 29
+   },
+   "conditions": {
+    "more right than the rule": true,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": true
+   },
+   "meets_all": false,
+   "threshold": 0.9734,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  },
+  "cloudflare/clef": {
+   "group": "open",
+   "host": "cloudflare",
+   "version": "cloudflare/clef",
+   "counted": true,
+   "why_not": null,
+   "usd": 0.34786584,
+   "right": 108,
+   "right_range": [
+    0.47082289134825817,
+    0.607669482518225
+   ],
+   "helped": 8,
+   "too_early": 2,
+   "missed": 90,
+   "fine_interrupted": 0,
+   "interrupted": 2,
+   "right_by_onset": {
+    "writer": 108,
+    "reader a": 108,
+    "reader b": 108,
+    "middle of both": 108
+   },
+   "won": 52,
+   "lost": 53,
+   "lead_points": -0.5,
+   "lead_range_points": [
+    -14.839150636360415,
+    13.858498748495506
+   ],
+   "p": 1.0,
+   "p_corrected": 1,
+   "lead_by_onset": {
+    "writer": 0,
+    "reader a": 22,
+    "reader b": 32,
+    "middle of both": 28
+   },
+   "conditions": {
+    "more right than the rule": false,
+    "sure enough": false,
+    "no more interruptions than the rule": true,
+    "more right than the clock": false,
+    "more right than silence": true,
+    "ahead whoever says since when": false
+   },
+   "meets_all": false,
+   "threshold": 0.9563,
+   "looks_without_answer": 0,
+   "visits_touched_by_them": 0,
+   "same_verdict_if_they_were_help": true
+  }
+ },
+ "order_turns_with_the_onset": [
+  "baseten/elephant-1",
+  "baseten/groundhog-1",
+  "baseten/joey-1",
+  "cloudflare/clef",
+  "cloudflare/clef-flash",
+  "cloudflare/clef-omni",
+  "nvidia/nemotron-3.5-decision-8b"
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "times": 13,
+ "left_out": 0,
+ "models": [
+  {
+   "id": "baseten/joey-1",
+   "version": "baseten/joey-1-20261029",
+   "host": "baseten",
+   "says": [
+    "BaseTen",
+    "baseten"
+   ],
+   "threshold": 0.6110208060304873
+  },
+  {
+   "id": "baseten/elephant-1",
+   "version": "baseten/elephant-1-20261021",
+   "host": "baseten",
+   "says": [
+    "BaseTen",
+    "baseten"
+   ],
+   "threshold": 0.911028177662618
+  },
+  {
+   "id": "baseten/groundhog-1",
+   "version": "baseten/groundhog-1-20261120",
+   "host": "baseten",
+   "says": [
+    "BaseTen",
+    "baseten"
+   ],
+   "threshold": 0.9259826120437399
+  },
+  {
+   "id": "cloudflare/clef-flash",
+   "version": "cloudflare/clef-flash",
+   "host": "cloudflare",
+   "says": [
+    "Cloudflare",
+    "cloudflare"
+   ],
+   "threshold": 0.7066
+  },
+  {
+   "id": "nvidia/nemotron-3.5-decision-8b",
+   "version": "nvidia/nemotron-3.5-decision-8b-20261208",
+   "host": "deepinfra/bf16",
+   "says": [
+    "DeepInfra",
+    "deepinfra"
+   ],
+   "threshold": 0.9712854051590241
+  },
+  {
+   "id": "baseten/mammoth-1",
+   "version": "baseten/mammoth-1-20261021",
+   "host": "baseten",
+   "says": [
+    "BaseTen",
+    "baseten"
+   ],
+   "threshold": 0.6136669656154775
+  },
+  {
+   "id": "cloudflare/clef-omni",
+   "version": "cloudflare/clef-omni-20261009",
+   "host": "cloudflare",
+   "says": [
+    "Cloudflare",
+    "cloudflare"
+   ],
+   "threshold": 0.9575
+  },
+  {
+   "id": "cloudflare/clef-2",
+   "version": "cloudflare/clef-2-20261211",
+   "host": "cloudflare",
+   "says": [
+    "Cloudflare",
+    "cloudflare"
+   ],
+   "threshold": 0.9734
+  },
+  {
+   "id": "cloudflare/clef",
+   "version": "cloudflare/clef",
+   "host": "cloudflare",
+   "says": [
+    "Cloudflare",
+    "cloudflare"
+   ],
+   "threshold": 0.9563
+  }
+ ],
+ "ended": {}
+}

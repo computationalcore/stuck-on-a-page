@@ -1,0 +1,10 @@
+{"id":"n003","t":40,"choice":"wait","p":{"help_now":0.0671,"wait":0.8637,"not_sure":0.0692},"tokens":342,"cost":5.13e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n011","t":80,"choice":"wait","p":{"help_now":0.0994,"wait":0.7604,"not_sure":0.1402},"tokens":335,"cost":5.025e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n036","t":180,"choice":"help_now","p":{"help_now":0.766,"wait":0.1805,"not_sure":0.0535},"tokens":532,"cost":7.98e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n039","t":20,"choice":"not_sure","p":{"help_now":0.2112,"wait":0.3365,"not_sure":0.4523},"tokens":291,"cost":4.365e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n046","t":10,"choice":"not_sure","p":{"help_now":0.2829,"wait":0.3527,"not_sure":0.3644},"tokens":299,"cost":4.485e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n048","t":50,"choice":"wait","p":{"help_now":0.326,"wait":0.541,"not_sure":0.133},"tokens":339,"cost":5.085e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n054","t":100,"choice":"help_now","p":{"help_now":0.9542,"wait":0.0321,"not_sure":0.0137},"tokens":426,"cost":6.39e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n068","t":10,"choice":"wait","p":{"help_now":0.1936,"wait":0.463,"not_sure":0.3434},"tokens":291,"cost":4.365e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n076","t":10,"choice":"wait","p":{"help_now":0.0886,"wait":0.6833,"not_sure":0.2281},"tokens":286,"cost":4.29e-05,"model":"cloudflare/clef-omni-20261009"}
+{"id":"n097","t":80,"choice":"help_now","p":{"help_now":0.4566,"wait":0.4224,"not_sure":0.121},"tokens":350,"cost":5.25e-05,"model":"cloudflare/clef-omni-20261009"}

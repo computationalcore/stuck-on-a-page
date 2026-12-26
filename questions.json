@@ -1,0 +1,11 @@
+{
+ "next": {
+  "type": "choice",
+  "instructions": "The text tells what one person has done on a web page so far. Would a kind colleague looking over the shoulder offer help at this moment, or leave the person alone?",
+  "criteria": {
+   "help_now": "The person is stuck: they cannot get on by themselves, and an offer of help would be welcome now.",
+   "wait": "The person is getting on, reading, thinking, away or correcting something alone. An offer now would only disturb.",
+   "not_sure": "The actions so far do not say enough to decide."
+  }
+ }
+}

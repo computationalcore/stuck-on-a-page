@@ -1,0 +1,10 @@
+{"id":"n003","t":40,"choice":"wait","p":{"help_now":0.0014825477506178544,"wait":0.9861042319122051,"not_sure":0.01241322033717696},"tokens":304,"cost":1.064e-05,"model":"baseten/groundhog-1-20261120"}
+{"id":"n011","t":80,"choice":"wait","p":{"help_now":0.0032520688133669553,"wait":0.9017085493086932,"not_sure":0.09503938187793987},"tokens":298,"cost":1.043e-05,"model":"baseten/groundhog-1-20261120"}
+{"id":"n036","t":180,"choice":"wait","p":{"help_now":0.3092344649462799,"wait":0.44993349160089036,"not_sure":0.24083204345282969},"tokens":494,"cost":1.729e-05,"model":"baseten/groundhog-1-20261120"}
+{"id":"n039","t":20,"choice":"wait","p":{"help_now":0.011120059622185118,"wait":0.8833757521979656,"not_sure":0.10550418817984919},"tokens":254,"cost":8.89e-06,"model":"baseten/groundhog-1-20261120"}
+{"id":"n046","t":10,"choice":"wait","p":{"help_now":0.006058557497568725,"wait":0.8991696578187756,"not_sure":0.09477178468365584},"tokens":259,"cost":9.065e-06,"model":"baseten/groundhog-1-20261120"}
+{"id":"n048","t":50,"choice":"wait","p":{"help_now":0.01312614477160244,"wait":0.9202137917355099,"not_sure":0.06666006349288761},"tokens":302,"cost":1.057e-05,"model":"baseten/groundhog-1-20261120"}
+{"id":"n054","t":100,"choice":"help_now","p":{"help_now":0.7108646952128728,"wait":0.2307839772588004,"not_sure":0.0583513275283269},"tokens":393,"cost":1.3755e-05,"model":"baseten/groundhog-1-20261120"}
+{"id":"n068","t":10,"choice":"wait","p":{"help_now":0.004218956960068363,"wait":0.911041027241139,"not_sure":0.08474001579879271},"tokens":254,"cost":8.89e-06,"model":"baseten/groundhog-1-20261120"}
+{"id":"n076","t":10,"choice":"wait","p":{"help_now":0.0012812389232353923,"wait":0.9656751737313852,"not_sure":0.03304358734537919},"tokens":250,"cost":8.75e-06,"model":"baseten/groundhog-1-20261120"}
+{"id":"n097","t":80,"choice":"wait","p":{"help_now":0.06923859157595506,"wait":0.6569174665541804,"not_sure":0.2738439418698646},"tokens":313,"cost":1.0955e-05,"model":"baseten/groundhog-1-20261120"}

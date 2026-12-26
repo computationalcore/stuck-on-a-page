@@ -1,0 +1,10 @@
+{"id":"n003","t":40,"choice":"wait","p":{"help_now":0.0008508454523334832,"wait":0.9932431164972635,"not_sure":0.005906038050403095},"tokens":342,"cost":1.4364e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n011","t":80,"choice":"wait","p":{"help_now":0.0019042730594149176,"wait":0.956088135957504,"not_sure":0.04200759098308114},"tokens":334,"cost":1.4028e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n036","t":180,"choice":"wait","p":{"help_now":0.16556621440764643,"wait":0.7898722328873216,"not_sure":0.04456155270503206},"tokens":531,"cost":2.2302e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n039","t":20,"choice":"wait","p":{"help_now":0.0036479331535603896,"wait":0.7634982763710207,"not_sure":0.23285379047541885},"tokens":291,"cost":1.2222e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n046","t":10,"choice":"wait","p":{"help_now":0.0017686902932914188,"wait":0.9752945849906974,"not_sure":0.02293672471601113},"tokens":298,"cost":1.2516e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n048","t":50,"choice":"wait","p":{"help_now":0.11246206090526073,"wait":0.830988477030327,"not_sure":0.05654946206441231},"tokens":339,"cost":1.4238e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n054","t":100,"choice":"wait","p":{"help_now":0.1363260849942629,"wait":0.8350984152252112,"not_sure":0.028575499780525912},"tokens":437,"cost":1.8354e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n068","t":10,"choice":"wait","p":{"help_now":0.0013478261401329362,"wait":0.9846075029661302,"not_sure":0.014044670893736915},"tokens":290,"cost":1.218e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n076","t":10,"choice":"wait","p":{"help_now":0.0017572431475120192,"wait":0.9689820314318531,"not_sure":0.029260725420634827},"tokens":286,"cost":1.2012e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}
+{"id":"n097","t":80,"choice":"wait","p":{"help_now":0.005026898265606852,"wait":0.7941743549047151,"not_sure":0.20079874682967797},"tokens":349,"cost":1.4658e-05,"model":"nvidia/nemotron-3.5-decision-8b-20261208"}

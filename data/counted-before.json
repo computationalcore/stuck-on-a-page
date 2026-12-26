@@ -1,0 +1,176 @@
+{
+ "baseten/joey-1": {
+  "found": 1,
+  "early": 3,
+  "interrupted": 4,
+  "right": 50,
+  "threshold": 0.6110208060304873,
+  "right_in_practice": 17,
+  "own_first_choice": {
+   "found": 3,
+   "interrupted": 24,
+   "right": 43
+  },
+  "against_tuned_rule": {
+   "won": 19,
+   "lost": 27,
+   "p": 0.3019956131896606
+  }
+ },
+ "baseten/elephant-1": {
+  "found": 4,
+  "early": 0,
+  "interrupted": 0,
+  "right": 54,
+  "threshold": 0.911028177662618,
+  "right_in_practice": 18,
+  "own_first_choice": {
+   "found": 3,
+   "interrupted": 26,
+   "right": 44
+  },
+  "against_tuned_rule": {
+   "won": 21,
+   "lost": 25,
+   "p": 0.6587380770236564
+  }
+ },
+ "baseten/groundhog-1": {
+  "found": 3,
+  "early": 0,
+  "interrupted": 0,
+  "right": 53,
+  "threshold": 0.9259826120437399,
+  "right_in_practice": 18,
+  "own_first_choice": {
+   "found": 6,
+   "interrupted": 19,
+   "right": 51
+  },
+  "against_tuned_rule": {
+   "won": 19,
+   "lost": 24,
+   "p": 0.542384011856484
+  }
+ },
+ "nvidia/nemotron-3.5-decision-8b": {
+  "found": 5,
+  "early": 1,
+  "interrupted": 1,
+  "right": 55,
+  "threshold": 0.9712854051590241,
+  "right_in_practice": 18,
+  "own_first_choice": {
+   "found": 7,
+   "interrupted": 21,
+   "right": 52
+  },
+  "against_tuned_rule": {
+   "won": 22,
+   "lost": 25,
+   "p": 0.7708669945730264
+  }
+ },
+ "baseten/mammoth-1": {
+  "found": 6,
+  "early": 9,
+  "interrupted": 9,
+  "right": 56,
+  "threshold": 0.6136669656154775,
+  "right_in_practice": 18,
+  "own_first_choice": {
+   "found": 11,
+   "interrupted": 15,
+   "right": 59
+  },
+  "against_tuned_rule": {
+   "won": 20,
+   "lost": 22,
+   "p": 0.8776143287523155
+  }
+ },
+ "cloudflare/clef-omni": {
+  "found": 2,
+  "early": 1,
+  "interrupted": 1,
+  "right": 52,
+  "threshold": 0.9575,
+  "right_in_practice": 17,
+  "own_first_choice": {
+   "found": 8,
+   "interrupted": 55,
+   "right": 38
+  },
+  "against_tuned_rule": {
+   "won": 19,
+   "lost": 25,
+   "p": 0.4513808323961257
+  }
+ },
+ "cloudflare/clef-2": {
+  "found": 7,
+  "early": 3,
+  "interrupted": 3,
+  "right": 57,
+  "threshold": 0.9734,
+  "right_in_practice": 18,
+  "own_first_choice": {
+   "found": 16,
+   "interrupted": 34,
+   "right": 51
+  },
+  "against_tuned_rule": {
+   "won": 20,
+   "lost": 21,
+   "p": 1.0
+  }
+ },
+ "tuned rule, 50 s or 3": {
+  "found": 27,
+  "early": 10,
+  "interrupted": 29,
+  "right": 58
+ },
+ "plain rule, 30 s or 3": {
+  "found": 18,
+  "early": 30,
+  "interrupted": 63,
+  "right": 35,
+  "against_tuned_rule": {
+   "won": 4,
+   "lost": 27,
+   "p": 3.39532271027565e-05
+  }
+ },
+ "clock, 150 s": {
+  "found": 42,
+  "early": 0,
+  "interrupted": 30,
+  "right": 62,
+  "against_tuned_rule": {
+   "won": 21,
+   "lost": 17,
+   "p": 0.6271025701571489
+  }
+ },
+ "say nothing": {
+  "found": 0,
+  "early": 0,
+  "interrupted": 0,
+  "right": 50,
+  "against_tuned_rule": {
+   "won": 19,
+   "lost": 27,
+   "p": 0.3019956131896606
+  }
+ },
+ "picked": {
+  "rule": [
+   50,
+   3
+  ],
+  "rule_right_in_practice": 22,
+  "clock": 150,
+  "clock_right_in_practice": 19
+ }
+}
